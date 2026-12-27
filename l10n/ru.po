@@ -1,0 +1,83 @@
+# ShowFPS in ru. Written with machine help: corrections from native speakers are welcome.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgctxt "mod.description"
+msgid "Shows an FPS counter and GPU usage in the game."
+msgstr "Показывает в игре счётчик FPS и загрузку GPU."
+
+msgctxt "row.Enabled.label"
+msgid "Show FPS Counter"
+msgstr "Показывать счётчик FPS"
+
+msgctxt "row.Enabled.description"
+msgid "Shows the frame rate in real time. F11 turns it on and off too."
+msgstr "Показывает частоту кадров в реальном времени. Включается и выключается также клавишей F11."
+
+msgctxt "row.GPU.label"
+msgid "Show GPU Usage (%)"
+msgstr "Показывать загрузку GPU (%)"
+
+msgctxt "row.GPU.description"
+msgid "Shows the GPU load next to the FPS, e.g. 60 GPU: 84%."
+msgstr "Показывает загрузку GPU рядом с FPS, например 60 GPU: 84%."
+
+msgctxt "row.FrameTime.label"
+msgid "Show Frame Time (ms)"
+msgstr "Показывать время кадра (мс)"
+
+msgctxt "row.FrameTime.description"
+msgid "Shows the time per frame, in milliseconds, next to the FPS."
+msgstr "Показывает рядом с FPS время одного кадра в миллисекундах."
+
+msgctxt "row.Background.label"
+msgid "Show Background Box"
+msgstr "Показывать фон"
+
+msgctxt "row.Background.description"
+msgid "On: the counter has a colored box behind it. Off: text only."
+msgstr "Вкл.: у счётчика цветной фон. Выкл.: только текст."
+
+msgctxt "row.Position.label"
+msgid "Corner: Top-Right"
+msgstr "Угол: справа вверху"
+
+msgctxt "row.Position.description"
+msgid "On: the counter is in the top-right corner. Off: top-left."
+msgstr "Вкл.: счётчик справа вверху. Выкл.: слева вверху."
+
+msgctxt "row.DynamicColor.label"
+msgid "Dynamic Color by FPS"
+msgstr "Цвет в зависимости от FPS"
+
+msgctxt "row.DynamicColor.description"
+msgid "Colors the text by frame rate: green from 50, yellow from 30, red below 30."
+msgstr "Меняет цвет текста по частоте кадров: зелёный от 50, жёлтый от 30, красный ниже 30."
+
+msgctxt "row.Detailed.label"
+msgid "Detailed Decimal FPS"
+msgstr "FPS с десятыми"
+
+msgctxt "row.Detailed.description"
+msgid "Shows one decimal, e.g. 59.8, instead of whole numbers."
+msgstr "Показывает десятые доли, например 59.8, вместо целых чисел."
+
+msgctxt "row.FontSize.label"
+msgid "Font Size"
+msgstr "Размер текста"
+
+msgctxt "row.FontSize.description"
+msgid "The size of the counter's text, 12 to 32."
+msgstr "Размер текста счётчика, от 12 до 32."
+
+msgctxt "row.TextColor.label"
+msgid "Text Color (0-4)"
+msgstr "Цвет текста (0-4)"
+
+msgctxt "row.TextColor.description"
+msgid "0 = white, 1 = green, 2 = yellow, 3 = cyan, 4 = red. Dynamic Color by FPS overrides it."
+msgstr "0 = белый, 1 = зелёный, 2 = жёлтый, 3 = голубой, 4 = красный. Цвет в зависимости от FPS важнее."

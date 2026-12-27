@@ -1,0 +1,83 @@
+# ShowFPS in hu. Written with machine help: corrections from native speakers are welcome.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: hu\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "mod.description"
+msgid "Shows an FPS counter and GPU usage in the game."
+msgstr "FPS-számlálót és GPU-kihasználtságot jelenít meg a játékban."
+
+msgctxt "row.Enabled.label"
+msgid "Show FPS Counter"
+msgstr "FPS-számláló megjelenítése"
+
+msgctxt "row.Enabled.description"
+msgid "Shows the frame rate in real time. F11 turns it on and off too."
+msgstr "Valós időben mutatja a képkockasebességet. Az F11 billentyűvel is be- és kikapcsolható."
+
+msgctxt "row.GPU.label"
+msgid "Show GPU Usage (%)"
+msgstr "GPU-kihasználtság (%)"
+
+msgctxt "row.GPU.description"
+msgid "Shows the GPU load next to the FPS, e.g. 60 GPU: 84%."
+msgstr "Az FPS mellett a GPU kihasználtságát is mutatja, pl. 60 GPU: 84%."
+
+msgctxt "row.FrameTime.label"
+msgid "Show Frame Time (ms)"
+msgstr "Képkockaidő (ms)"
+
+msgctxt "row.FrameTime.description"
+msgid "Shows the time per frame, in milliseconds, next to the FPS."
+msgstr "Az FPS mellett egy képkocka idejét is mutatja ezredmásodpercben."
+
+msgctxt "row.Background.label"
+msgid "Show Background Box"
+msgstr "Háttér megjelenítése"
+
+msgctxt "row.Background.description"
+msgid "On: the counter has a colored box behind it. Off: text only."
+msgstr "Be: a számláló színes hátteret kap. Ki: csak szöveg."
+
+msgctxt "row.Position.label"
+msgid "Corner: Top-Right"
+msgstr "Sarok: jobb felső"
+
+msgctxt "row.Position.description"
+msgid "On: the counter is in the top-right corner. Off: top-left."
+msgstr "Be: a számláló a jobb felső sarokban van. Ki: a bal felsőben."
+
+msgctxt "row.DynamicColor.label"
+msgid "Dynamic Color by FPS"
+msgstr "Szín az FPS alapján"
+
+msgctxt "row.DynamicColor.description"
+msgid "Colors the text by frame rate: green from 50, yellow from 30, red below 30."
+msgstr "Az FPS alapján színezi a szöveget: 50-től zöld, 30-tól sárga, 30 alatt piros."
+
+msgctxt "row.Detailed.label"
+msgid "Detailed Decimal FPS"
+msgstr "FPS tizedesjeggyel"
+
+msgctxt "row.Detailed.description"
+msgid "Shows one decimal, e.g. 59.8, instead of whole numbers."
+msgstr "Egy tizedesjegyet is mutat, pl. 59.8, egész számok helyett."
+
+msgctxt "row.FontSize.label"
+msgid "Font Size"
+msgstr "Szövegméret"
+
+msgctxt "row.FontSize.description"
+msgid "The size of the counter's text, 12 to 32."
+msgstr "A számláló szövegének mérete, 12 és 32 között."
+
+msgctxt "row.TextColor.label"
+msgid "Text Color (0-4)"
+msgstr "Szövegszín (0-4)"
+
+msgctxt "row.TextColor.description"
+msgid "0 = white, 1 = green, 2 = yellow, 3 = cyan, 4 = red. Dynamic Color by FPS overrides it."
+msgstr "0 = fehér, 1 = zöld, 2 = sárga, 3 = cián, 4 = piros. A Szín az FPS alapján beállítás elsőbbséget élvez."

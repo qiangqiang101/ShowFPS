@@ -21,9 +21,9 @@ void LoadConfig(const std::wstring& modDir) {
     
     int pos = GetPrivateProfileIntW(L"ShowFPS", L"Position", 1, ini.c_str());
     if (pos >= 0 && pos <= 3) {
-        g_Config.position = static_cast<OverlayCorner>(pos);
+        g_Config.position = static_cast<Corner>(pos);
     } else {
-        g_Config.position = OverlayCorner::TopRight;
+        g_Config.position = Corner::TopRight;
     }
 
     g_Config.detailed = GetPrivateProfileIntW(L"ShowFPS", L"Detailed", 0, ini.c_str()) != 0;

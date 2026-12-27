@@ -1,0 +1,83 @@
+# ShowFPS in nl. Written with machine help: corrections from native speakers are welcome.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "mod.description"
+msgid "Shows an FPS counter and GPU usage in the game."
+msgstr "Toont een FPS-teller en het GPU-gebruik in het spel."
+
+msgctxt "row.Enabled.label"
+msgid "Show FPS Counter"
+msgstr "FPS-teller tonen"
+
+msgctxt "row.Enabled.description"
+msgid "Shows the frame rate in real time. F11 turns it on and off too."
+msgstr "Toont de beeldsnelheid in realtime. Je kunt de teller ook met F11 in- en uitschakelen."
+
+msgctxt "row.GPU.label"
+msgid "Show GPU Usage (%)"
+msgstr "GPU-gebruik tonen (%)"
+
+msgctxt "row.GPU.description"
+msgid "Shows the GPU load next to the FPS, e.g. 60 GPU: 84%."
+msgstr "Toont het GPU-gebruik naast de FPS, bijv. 60 GPU: 84%."
+
+msgctxt "row.FrameTime.label"
+msgid "Show Frame Time (ms)"
+msgstr "Tijd per beeld tonen (ms)"
+
+msgctxt "row.FrameTime.description"
+msgid "Shows the time per frame, in milliseconds, next to the FPS."
+msgstr "Toont de tijd per beeld, in milliseconden, naast de FPS."
+
+msgctxt "row.Background.label"
+msgid "Show Background Box"
+msgstr "Achtergrond tonen"
+
+msgctxt "row.Background.description"
+msgid "On: the counter has a colored box behind it. Off: text only."
+msgstr "Aan: de teller heeft een gekleurde achtergrond. Uit: alleen tekst."
+
+msgctxt "row.Position.label"
+msgid "Corner: Top-Right"
+msgstr "Hoek: rechtsboven"
+
+msgctxt "row.Position.description"
+msgid "On: the counter is in the top-right corner. Off: top-left."
+msgstr "Aan: de teller staat rechtsboven. Uit: linksboven."
+
+msgctxt "row.DynamicColor.label"
+msgid "Dynamic Color by FPS"
+msgstr "Kleur op basis van FPS"
+
+msgctxt "row.DynamicColor.description"
+msgid "Colors the text by frame rate: green from 50, yellow from 30, red below 30."
+msgstr "Kleurt de tekst op basis van de FPS: groen vanaf 50, geel vanaf 30, rood onder 30."
+
+msgctxt "row.Detailed.label"
+msgid "Detailed Decimal FPS"
+msgstr "FPS met decimaal"
+
+msgctxt "row.Detailed.description"
+msgid "Shows one decimal, e.g. 59.8, instead of whole numbers."
+msgstr "Toont één decimaal, bijv. 59.8, in plaats van hele getallen."
+
+msgctxt "row.FontSize.label"
+msgid "Font Size"
+msgstr "Tekstgrootte"
+
+msgctxt "row.FontSize.description"
+msgid "The size of the counter's text, 12 to 32."
+msgstr "De grootte van de tekst van de teller, 12 tot 32."
+
+msgctxt "row.TextColor.label"
+msgid "Text Color (0-4)"
+msgstr "Tekstkleur (0-4)"
+
+msgctxt "row.TextColor.description"
+msgid "0 = white, 1 = green, 2 = yellow, 3 = cyan, 4 = red. Dynamic Color by FPS overrides it."
+msgstr "0 = wit, 1 = groen, 2 = geel, 3 = cyaan, 4 = rood. Kleur op basis van FPS gaat voor."

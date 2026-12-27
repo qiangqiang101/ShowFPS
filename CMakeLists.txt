@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(showfps VERSION 1.1.1 LANGUAGES C CXX RC)
+project(showfps VERSION 1.2.0 LANGUAGES C CXX RC)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -20,7 +20,9 @@ add_library(showfps SHARED
     src/config.cpp
     src/fps_counter.cpp
     src/gpu_monitor.cpp
-    src/overlay.cpp
+    src/badge.cpp
+    src/game_hud.cpp
+    src/menu_hud.cpp
     src/dxgi_hook.cpp
     src/version.rc
 )
@@ -28,7 +30,6 @@ add_library(showfps SHARED
 target_link_libraries(showfps PRIVATE
     fh2mod_api
     user32
-    gdi32
     dwmapi
     dxgi
     d3d11
@@ -42,6 +43,9 @@ set_target_properties(showfps PROPERTIES
 
 target_compile_definitions(showfps PRIVATE
     SHOWFPS_VERSION="${PROJECT_VERSION}"
+    SHOWFPS_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}
+    SHOWFPS_VERSION_MINOR=${PROJECT_VERSION_MINOR}
+    SHOWFPS_VERSION_PATCH=${PROJECT_VERSION_PATCH}
     WIN32_LEAN_AND_MEAN
     NOMINMAX
     UNICODE
@@ -57,10 +61,12 @@ endif()
 
 # Package target for easy distribution
 add_custom_target(dist
-    COMMAND ${CMAKE_COMMAND} -E make_directory ${CMAKE_BINARY_DIR}/dist/fh2-mods
+    COMMAND ${CMAKE_COMMAND} -E make_directory ${CMAKE_BINARY_DIR}/dist/fh2-mods ${CMAKE_BINARY_DIR}/dist/fh2ff-mods
     COMMAND ${CMAKE_COMMAND} -E copy $<TARGET_FILE_DIR:fh2mod_platform>/DWrite.dll ${CMAKE_BINARY_DIR}/dist/DWrite.dll
     COMMAND ${CMAKE_COMMAND} -E copy $<TARGET_FILE:showfps> ${CMAKE_BINARY_DIR}/dist/fh2-mods/ShowFPS.dll
+    COMMAND ${CMAKE_COMMAND} -E copy $<TARGET_FILE:showfps> ${CMAKE_BINARY_DIR}/dist/fh2ff-mods/ShowFPS.dll
     COMMAND ${CMAKE_COMMAND} -E copy ${CMAKE_SOURCE_DIR}/src/ShowFPS.ini ${CMAKE_BINARY_DIR}/dist/fh2-mods/ShowFPS.ini
+    COMMAND ${CMAKE_COMMAND} -E copy ${CMAKE_SOURCE_DIR}/src/ShowFPS.ini ${CMAKE_BINARY_DIR}/dist/fh2ff-mods/ShowFPS.ini
     COMMAND ${CMAKE_COMMAND} -E copy ${CMAKE_SOURCE_DIR}/platform/third_party/minhook/LICENSE.txt ${CMAKE_BINARY_DIR}/dist/LICENSE-MinHook.txt
     DEPENDS fh2mod_platform showfps
     COMMENT "Packaging ShowFPS distribution..."

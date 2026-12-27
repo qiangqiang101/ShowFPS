@@ -1,6 +1,5 @@
 #include "dxgi_hook.h"
 #include "fps_counter.h"
-#include "overlay.h"
 
 #include <d3d11.h>
 #include <dxgi1_2.h>
@@ -66,20 +65,9 @@ struct PresentScope {
     ~PresentScope() { --t_presentDepth; }
 };
 
-void OnFramePresented(IUnknown* sc, UINT flags) {
+void OnFramePresented(UINT flags) {
     if ((flags & DXGI_PRESENT_TEST) == 0) {
         g_FpsCounter.OnFrame();
-    }
-
-    if (sc) {
-        IDXGISwapChain* swapChain = nullptr;
-        if (SUCCEEDED(sc->QueryInterface(__uuidof(IDXGISwapChain), reinterpret_cast<void**>(&swapChain))) && swapChain) {
-            DXGI_SWAP_CHAIN_DESC desc{};
-            if (SUCCEEDED(swapChain->GetDesc(&desc)) && desc.OutputWindow) {
-                g_Overlay.SetGameWindow(desc.OutputWindow);
-            }
-            swapChain->Release();
-        }
     }
 }
 
@@ -123,7 +111,7 @@ HRESULT STDMETHODCALLTYPE DetourPresent(IDXGISwapChain* This, UINT SyncInterval,
     if (scope.outermost) {
         uint64_t c = ++g_PresentCalls;
         LogFrameMilestone("Present", c, Flags);
-        OnFramePresented(This, Flags);
+        OnFramePresented(Flags);
         NoteSwapChain(This, false);
     }
     return g_OrigPresent ? g_OrigPresent(This, SyncInterval, Flags) : S_OK;
@@ -134,7 +122,7 @@ HRESULT STDMETHODCALLTYPE DetourPresent1(IDXGISwapChain1* This, UINT SyncInterva
     if (scope.outermost) {
         uint64_t c = ++g_Present1Calls;
         LogFrameMilestone("Present1", c, PresentFlags);
-        OnFramePresented(This, PresentFlags);
+        OnFramePresented(PresentFlags);
         NoteSwapChain(This, true);
     }
     return g_OrigPresent1 ? g_OrigPresent1(This, SyncInterval, PresentFlags, pPresentParameters) : S_OK;
@@ -146,7 +134,7 @@ HRESULT STDMETHODCALLTYPE DetourVmtPresent(IDXGISwapChain* This, UINT SyncInterv
     if (scope.outermost) {
         uint64_t c = ++g_VmtCalls;
         LogFrameMilestone("VmtPresent", c, Flags);
-        OnFramePresented(This, Flags);
+        OnFramePresented(Flags);
     }
     const VtableHook* h = FindVtableHook(*reinterpret_cast<void***>(This));
     if (!h) h = &g_Vtables[0];
@@ -158,7 +146,7 @@ HRESULT STDMETHODCALLTYPE DetourVmtPresent1(IDXGISwapChain1* This, UINT SyncInte
     if (scope.outermost) {
         uint64_t c = ++g_VmtCalls;
         LogFrameMilestone("VmtPresent1", c, PresentFlags);
-        OnFramePresented(This, PresentFlags);
+        OnFramePresented(PresentFlags);
     }
     const VtableHook* h = FindVtableHook(*reinterpret_cast<void***>(This));
     if (!h) h = &g_Vtables[0];
@@ -226,10 +214,6 @@ HRESULT STDMETHODCALLTYPE DetourCreateSwapChain(
 ) {
     HRESULT hr = g_OrigCreateSwapChain ? g_OrigCreateSwapChain(This, pDevice, pDesc, ppSwapChain) : E_FAIL;
     if (SUCCEEDED(hr) && ppSwapChain && *ppSwapChain) {
-        HWND hwnd = pDesc ? pDesc->OutputWindow : nullptr;
-        if (hwnd && IsWindow(hwnd)) {
-            g_Overlay.SetGameWindow(hwnd);
-        }
         NoteSwapChain(*ppSwapChain, false);
     }
     return hr;
@@ -244,10 +228,6 @@ HRESULT STDMETHODCALLTYPE DetourCreateSwapChainForHwnd(
     IDXGIOutput* pRestrictToOutput,
     IDXGISwapChain1** ppSwapChain
 ) {
-    if (hWnd && IsWindow(hWnd)) {
-        g_Overlay.SetGameWindow(hWnd);
-    }
-
     HRESULT hr = g_OrigCreateSwapChainForHwnd ?
         g_OrigCreateSwapChainForHwnd(This, pDevice, hWnd, pDesc, pFullscreenDesc, pRestrictToOutput, ppSwapChain) : E_FAIL;
 

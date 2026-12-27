@@ -1,0 +1,123 @@
+# ShowFPS: the English text to translate, from tools/l10n/extract.py. Don't edit this file: run it again.
+# Translate it into l10n/<language>.po (pl.po, pt_BR.po): docs/translating.md in the FH2 Mod Platform.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ShowFPS\n"
+
+#: src/showfps.cpp:210
+#, max-length:450
+msgctxt "mod.description"
+msgid "Shows an FPS counter and GPU usage in the game."
+msgstr ""
+
+#: src/showfps.cpp:232
+#, max-length:30
+msgctxt "row.Enabled.label"
+msgid "Show FPS Counter"
+msgstr ""
+
+#: src/showfps.cpp:233
+#, max-length:450
+msgctxt "row.Enabled.description"
+msgid "Shows the frame rate in real time. F11 turns it on and off too."
+msgstr ""
+
+#: src/showfps.cpp:241
+#, max-length:30
+msgctxt "row.GPU.label"
+msgid "Show GPU Usage (%)"
+msgstr ""
+
+#: src/showfps.cpp:242
+#, max-length:450
+msgctxt "row.GPU.description"
+msgid "Shows the GPU load next to the FPS, e.g. 60 GPU: 84%."
+msgstr ""
+
+#: src/showfps.cpp:250
+#, max-length:30
+msgctxt "row.FrameTime.label"
+msgid "Show Frame Time (ms)"
+msgstr ""
+
+#: src/showfps.cpp:251
+#, max-length:450
+msgctxt "row.FrameTime.description"
+msgid "Shows the time per frame, in milliseconds, next to the FPS."
+msgstr ""
+
+#: src/showfps.cpp:259
+#, max-length:30
+msgctxt "row.Background.label"
+msgid "Show Background Box"
+msgstr ""
+
+#: src/showfps.cpp:260
+#, max-length:450
+msgctxt "row.Background.description"
+msgid "On: the counter has a colored box behind it. Off: text only."
+msgstr ""
+
+#: src/showfps.cpp:268
+#, max-length:30
+msgctxt "row.Position.label"
+msgid "Corner: Top-Right"
+msgstr ""
+
+#: src/showfps.cpp:269
+#, max-length:450
+msgctxt "row.Position.description"
+msgid "On: the counter is in the top-right corner. Off: top-left."
+msgstr ""
+
+#: src/showfps.cpp:277
+#, max-length:30
+msgctxt "row.DynamicColor.label"
+msgid "Dynamic Color by FPS"
+msgstr ""
+
+#: src/showfps.cpp:278
+#, max-length:450
+msgctxt "row.DynamicColor.description"
+msgid "Colors the text by frame rate: green from 50, yellow from 30, red below 30."
+msgstr ""
+
+#: src/showfps.cpp:286
+#, max-length:30
+msgctxt "row.Detailed.label"
+msgid "Detailed Decimal FPS"
+msgstr ""
+
+#: src/showfps.cpp:287
+#, max-length:450
+msgctxt "row.Detailed.description"
+msgid "Shows one decimal, e.g. 59.8, instead of whole numbers."
+msgstr ""
+
+#. a slider
+#: src/showfps.cpp:298
+#, max-length:26
+msgctxt "row.FontSize.label"
+msgid "Font Size"
+msgstr ""
+
+#: src/showfps.cpp:299
+#, max-length:450
+msgctxt "row.FontSize.description"
+msgid "The size of the counter's text, 12 to 32."
+msgstr ""
+
+#. a slider
+#: src/showfps.cpp:313
+#, max-length:26
+msgctxt "row.TextColor.label"
+msgid "Text Color (0-4)"
+msgstr ""
+
+#: src/showfps.cpp:314
+#, max-length:450
+msgctxt "row.TextColor.description"
+msgid "0 = white, 1 = green, 2 = yellow, 3 = cyan, 4 = red. Dynamic Color by FPS overrides it."
+msgstr ""

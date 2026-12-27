@@ -1,0 +1,83 @@
+# ShowFPS in ja. Written with machine help: corrections from native speakers are welcome.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgctxt "mod.description"
+msgid "Shows an FPS counter and GPU usage in the game."
+msgstr "ゲーム中に FPS と GPU 使用率を表示します。"
+
+msgctxt "row.Enabled.label"
+msgid "Show FPS Counter"
+msgstr "FPS を表示"
+
+msgctxt "row.Enabled.description"
+msgid "Shows the frame rate in real time. F11 turns it on and off too."
+msgstr "フレームレートをリアルタイムで表示します。F11 でもオンとオフを切り替えられます。"
+
+msgctxt "row.GPU.label"
+msgid "Show GPU Usage (%)"
+msgstr "GPU 使用率を表示（%）"
+
+msgctxt "row.GPU.description"
+msgid "Shows the GPU load next to the FPS, e.g. 60 GPU: 84%."
+msgstr "FPS の横に GPU 使用率を表示します。例: 60 GPU: 84%"
+
+msgctxt "row.FrameTime.label"
+msgid "Show Frame Time (ms)"
+msgstr "フレーム時間を表示（ms）"
+
+msgctxt "row.FrameTime.description"
+msgid "Shows the time per frame, in milliseconds, next to the FPS."
+msgstr "FPS の横に 1 フレームの時間をミリ秒で表示します。"
+
+msgctxt "row.Background.label"
+msgid "Show Background Box"
+msgstr "背景を表示"
+
+msgctxt "row.Background.description"
+msgid "On: the counter has a colored box behind it. Off: text only."
+msgstr "オン: 文字の後ろに色付きの背景を表示します。オフ: 文字だけを表示します。"
+
+msgctxt "row.Position.label"
+msgid "Corner: Top-Right"
+msgstr "位置: 右上"
+
+msgctxt "row.Position.description"
+msgid "On: the counter is in the top-right corner. Off: top-left."
+msgstr "オン: 画面の右上に表示します。オフ: 左上に表示します。"
+
+msgctxt "row.DynamicColor.label"
+msgid "Dynamic Color by FPS"
+msgstr "FPS で色を変更"
+
+msgctxt "row.DynamicColor.description"
+msgid "Colors the text by frame rate: green from 50, yellow from 30, red below 30."
+msgstr "フレームレートで文字の色が変わります。50 以上は緑、30 以上は黄、30 未満は赤です。"
+
+msgctxt "row.Detailed.label"
+msgid "Detailed Decimal FPS"
+msgstr "小数を表示"
+
+msgctxt "row.Detailed.description"
+msgid "Shows one decimal, e.g. 59.8, instead of whole numbers."
+msgstr "整数ではなく、59.8 のように小数第 1 位まで表示します。"
+
+msgctxt "row.FontSize.label"
+msgid "Font Size"
+msgstr "文字サイズ"
+
+msgctxt "row.FontSize.description"
+msgid "The size of the counter's text, 12 to 32."
+msgstr "文字の大きさです（12～32）。"
+
+msgctxt "row.TextColor.label"
+msgid "Text Color (0-4)"
+msgstr "文字の色（0-4）"
+
+msgctxt "row.TextColor.description"
+msgid "0 = white, 1 = green, 2 = yellow, 3 = cyan, 4 = red. Dynamic Color by FPS overrides it."
+msgstr "0 = 白、1 = 緑、2 = 黄、3 = 水色、4 = 赤。「FPS で色を変更」がオンのときは使われません。"

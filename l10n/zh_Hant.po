@@ -1,0 +1,83 @@
+# ShowFPS in zh_Hant. Written with machine help: corrections from native speakers are welcome.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgctxt "mod.description"
+msgid "Shows an FPS counter and GPU usage in the game."
+msgstr "在遊戲中顯示 FPS 和 GPU 使用率。"
+
+msgctxt "row.Enabled.label"
+msgid "Show FPS Counter"
+msgstr "顯示 FPS"
+
+msgctxt "row.Enabled.description"
+msgid "Shows the frame rate in real time. F11 turns it on and off too."
+msgstr "即時顯示畫面更新率。也可以按 F11 開啟或關閉。"
+
+msgctxt "row.GPU.label"
+msgid "Show GPU Usage (%)"
+msgstr "顯示 GPU 使用率 (%)"
+
+msgctxt "row.GPU.description"
+msgid "Shows the GPU load next to the FPS, e.g. 60 GPU: 84%."
+msgstr "在 FPS 旁顯示 GPU 使用率，例如 60 GPU: 84%。"
+
+msgctxt "row.FrameTime.label"
+msgid "Show Frame Time (ms)"
+msgstr "顯示每格時間 (毫秒)"
+
+msgctxt "row.FrameTime.description"
+msgid "Shows the time per frame, in milliseconds, next to the FPS."
+msgstr "在 FPS 旁顯示每格畫面所需的時間 (毫秒)。"
+
+msgctxt "row.Background.label"
+msgid "Show Background Box"
+msgstr "顯示背景"
+
+msgctxt "row.Background.description"
+msgid "On: the counter has a colored box behind it. Off: text only."
+msgstr "開啟：在數字後方顯示有顏色的背景。關閉：只顯示文字。"
+
+msgctxt "row.Position.label"
+msgid "Corner: Top-Right"
+msgstr "位置：右上角"
+
+msgctxt "row.Position.description"
+msgid "On: the counter is in the top-right corner. Off: top-left."
+msgstr "開啟：顯示在右上角。關閉：顯示在左上角。"
+
+msgctxt "row.DynamicColor.label"
+msgid "Dynamic Color by FPS"
+msgstr "依 FPS 改變顏色"
+
+msgctxt "row.DynamicColor.description"
+msgid "Colors the text by frame rate: green from 50, yellow from 30, red below 30."
+msgstr "依畫面更新率改變文字顏色：50 以上為綠色，30 以上為黃色，低於 30 為紅色。"
+
+msgctxt "row.Detailed.label"
+msgid "Detailed Decimal FPS"
+msgstr "顯示小數"
+
+msgctxt "row.Detailed.description"
+msgid "Shows one decimal, e.g. 59.8, instead of whole numbers."
+msgstr "顯示一位小數，例如 59.8，而不是整數。"
+
+msgctxt "row.FontSize.label"
+msgid "Font Size"
+msgstr "文字大小"
+
+msgctxt "row.FontSize.description"
+msgid "The size of the counter's text, 12 to 32."
+msgstr "文字的大小，12 到 32。"
+
+msgctxt "row.TextColor.label"
+msgid "Text Color (0-4)"
+msgstr "文字顏色 (0-4)"
+
+msgctxt "row.TextColor.description"
+msgid "0 = white, 1 = green, 2 = yellow, 3 = cyan, 4 = red. Dynamic Color by FPS overrides it."
+msgstr "0 = 白色，1 = 綠色，2 = 黃色，3 = 青色，4 = 紅色。開啟「依 FPS 改變顏色」時無效。"

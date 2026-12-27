@@ -3,7 +3,7 @@
 #include <windows.h>
 #include <string>
 
-enum class OverlayCorner {
+enum class Corner {
     TopLeft = 0,
     TopRight = 1,
     BottomRight = 2,
@@ -19,12 +19,16 @@ enum class TextColorPreset {
     Dynamic = 5
 };
 
+// The Font Size slider's range
+constexpr int kMinFontSize = 12;
+constexpr int kMaxFontSize = 32;
+
 struct ShowFpsConfig {
     bool enabled = true;
     bool showGpuUsage = true;       // e.g. "60 GPU:84%"
     bool showFrameTime = false;     // e.g. "60 GPU:84%  16.6 ms"
     bool showBackground = true;    // Option to disable background color
-    OverlayCorner position = OverlayCorner::TopRight;
+    Corner position = Corner::TopRight;
     bool detailed = false;
     int updateIntervalMs = 250;
     int toggleHotkey = VK_F11;
